@@ -1,0 +1,90 @@
+{
+  "candidate": {
+    "name": "Priyanshu Dhapodkar",
+    "first_name": "Priyanshu",
+    "email": "priyanshud070702work@gmail.com",
+    "phone": "+91 6268955512",
+    "location": "Pune, Maharashtra, India",
+    "experience_years": 2.5,
+    "current_role": "Software Engineer 2 at Fiserv India Pvt. Ltd.",
+    "current_company": "Fiserv",
+    "previous_company": "Brainvire",
+    "education": "B.Tech CSE, VIT (2020–2024)",
+    "linkedin": "https://linkedin.com/in/priyanshu-dhapodkar",
+    "github": "https://github.com/priyanshu070702",
+    "resume_link": "https://linkedin.com/in/priyanshu-dhapodkar",
+    "notice_availability": "Immediate / 30 days"
+  },
+  "experience_bounds": {
+    "min_years": 1.0,
+    "max_years": 4.5,
+    "disqualify_min_years_above": 4.0
+  },
+  "tracks": [
+    {
+      "id": "ai_engineer",
+      "name": "AI & LLM / GenAI Engineer",
+      "doc_type": "AI Engineer Resume (PDF) — GenAI, Agentic AI & RAG",
+      "doc_filename": "Priyanshu_Dhapodkar_AI_Engineer_Resume.pdf",
+      "short_hook": "2.5+ YOE SDE 2 building Agentic AI frameworks, RAG pipelines, FastAPI & Azure OpenAI",
+      "target_titles": [
+        "AI Engineer", "GenAI Engineer", "Generative AI Engineer", "LLM Engineer",
+        "Agentic AI Engineer", "Applied AI Engineer", "AI/ML Engineer", "ML Engineer",
+        "Machine Learning Engineer", "RAG Engineer", "Python AI Developer",
+        "AI Product Engineer", "Forward Deployed Engineer", "AI Research Engineer"
+      ],
+      "primary_skills": [
+        "Agentic AI", "AI Agents", "LLM", "LLMs", "RAG", "LangChain", "LangGraph",
+        "Azure OpenAI", "OpenAI", "Vector Search", "Embeddings", "Semantic Search",
+        "Prompt Engineering", "FastAPI", "Python", "PyMuPDF", "Guardrails", "NLP",
+        "Voice AI", "Evaluation", "Fine-tuning", "Inference"
+      ],
+      "secondary_skills": [
+        "PostgreSQL", "Docker", "Kubernetes", "AKS", "CI/CD", "GitHub Actions",
+        "Redis", "Microservices", "REST API", "TypeScript", "PyTorch"
+      ]
+    },
+    {
+      "id": "backend_engineer",
+      "name": "Backend & Distributed Systems Engineer",
+      "doc_type": "Backend Engineer Resume (PDF) — Java, Spring Boot, Python & Microservices",
+      "doc_filename": "Priyanshu_Dhapodkar_Backend_Engineer_Resume.pdf",
+      "short_hook": "2.5+ YOE SDE 2 at Fiserv building Java Spring Boot/Batch microservices, Python FastAPI & PostgreSQL/Redis",
+      "target_titles": [
+        "Backend Engineer", "Software Engineer", "SDE", "SDE 2", "SDE-2", "SDE II",
+        "Software Engineer 2", "Software Development Engineer", "Java Developer",
+        "Spring Boot Developer", "Backend Software Engineer", "Python Backend Engineer",
+        "Platform Engineer", "API Engineer", "Distributed Systems Engineer", "Full Stack Engineer"
+      ],
+      "primary_skills": [
+        "Java", "Spring Boot", "Spring Batch", "Microservices", "REST", "API",
+        "PostgreSQL", "Redis", "Quartz", "JPA", "Hibernate", "Batch Processing",
+        "Distributed Systems", "Python", "FastAPI", "Payments", "Fintech", "Go", "Node.js"
+      ],
+      "secondary_skills": [
+        "Docker", "Kubernetes", "AWS", "Azure", "GCP", "Kafka", "MySQL", "MongoDB",
+        "Git", "CI/CD", "Security", "Scalability", "System Design"
+      ]
+    },
+    {
+      "id": "frontend_engineer",
+      "name": "Frontend & Product UI Engineer",
+      "doc_type": "Frontend Engineer Resume (PDF) — React.js, Next.js, TypeScript & Performance",
+      "doc_filename": "Priyanshu_Dhapodkar_Frontend_Engineer_Resume.pdf",
+      "short_hook": "2.5+ YOE SDE 2 building scalable React.js, Next.js, TypeScript & Core Web Vitals experiences",
+      "target_titles": [
+        "Frontend Engineer", "Frontend Developer", "React Developer", "Next.js Developer",
+        "UI Engineer", "SDE 2 Frontend", "Software Engineer - Frontend", "Web Engineer",
+        "Product Engineer", "Full Stack Developer", "Full-Stack Engineer"
+      ],
+      "primary_skills": [
+        "React", "React.js", "Next.js", "TypeScript", "JavaScript", "Redux",
+        "react-i18next", "HTML5", "CSS3", "Tailwind", "Web Performance",
+        "Core Web Vitals", "Frontend", "UI/UX", "GraphQL"
+      ],
+      "secondary_skills": [
+        "Node.js", "Express", "REST API", "Firebase", "Git", "Docker", "Testing", "PostgreSQL"
+      ]
+    }
+  ]
+}

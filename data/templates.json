@@ -1,0 +1,17 @@
+{
+  "source_pdf": "LinkedIn Outreach Templates (Connection requests and job enquiry follow-up)",
+  "linkedin_connection_note": {
+    "max_chars": 200,
+    "template": "Hi {first_name}, I'm an SDE-2 ({track_short}) with 2.5+ YOE. {company}'s work in {domain_short} stood out to me, and I'd love to connect and learn from your experience. Thanks!"
+  },
+  "linkedin_alternative_note": {
+    "template": "Hi {first_name}, I came across {company}'s recent work in {domain_short} ({what_they_do_short}) and found it really inspiring. As a {track_name} (2.5+ YOE), I'd love to connect and follow your work. Best, {candidate_name}"
+  },
+  "linkedin_followup_message": {
+    "template": "Hi {first_name},\n\nThanks for connecting! I'm {candidate_name}, currently a Software Engineer 2 at {current_company} ({education}), focusing on {top_skills}.\n\nI've been following {company}'s work in {domain} — especially {what_they_do_short} — and it really caught my attention.\n\nI'm currently exploring {role_title} / {track_name} opportunities (2.5+ YOE) and saw {company}'s opening for {role_title}. Would you be open to referring me or sharing if there's a fit on your team? Here is my profile/resume ({doc_type}): {resume_link}\n\nIf you have 10–15 minutes, I'd also really value a quick chat about engineering at {company}. Thank you for your time!\n\nBest regards,\n{candidate_name}\nLinkedIn: {linkedin} | GitHub: {github}"
+  },
+  "email_referral_draft": {
+    "subject_template": "Referral / Application for {role_title} at {company} — {candidate_name} (2.5+ YOE, {current_company})",
+    "body_template": "Hi {recipient_greeting},\n\nI hope you're doing well!\n\nI'm {candidate_name}, currently a Software Engineer 2 at {current_company} (B.Tech CSE, VIT '24) with 2.5+ years of production experience across {top_skills}.\n\nI've been closely following {company}'s work in {domain} ({what_they_do}) and noticed your opening for {role_title} ({job_location}). Given my hands-on experience — {track_hook} — I'd love to be considered for this role (or referred to the hiring team).\n\nRecommended Referral Document to Attach: {doc_type}\n• Role of Interest: {role_title} ({job_url})\n• Resume / Profile: {resume_link}\n• LinkedIn: {linkedin}\n• GitHub: {github}\n\nI'd be grateful for a quick 10–15 minute conversation or guidance on next steps.\n\nBest regards,\n{candidate_name}\n{phone} | {candidate_email}"
+  }
+}

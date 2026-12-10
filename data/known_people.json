@@ -1,0 +1,52 @@
+{
+  "Sarvam AI": [
+    {"name": "Rishika Singh", "role": "Head of Talent Acquisition & HR", "category": "HR / Talent"},
+    {"name": "Aarthi Balaraman", "role": "Lead Recruiter, R&D", "category": "HR / Talent"}
+  ],
+  "Composio": [
+    {"name": "Pranjali Pate", "role": "Talent & People / Founding HR (Bengaluru)", "category": "HR / Talent"},
+    {"name": "Balaji Sundaravadivel", "role": "Head of Talent Acquisition", "category": "HR / Talent"}
+  ],
+  "Zenoti": [
+    {"name": "Dinesh Bheema", "role": "Talent Partner", "category": "HR / Talent"},
+    {"name": "Abhishek Srinivas", "role": "VP of Engineering", "category": "Engineering Leader"},
+    {"name": "Sai Pradeep Kumar Reddy Chitte", "role": "Senior Engineering Manager", "category": "Engineering Leader"}
+  ],
+  "Postman": [
+    {"name": "Pranav Tiwari", "role": "Head of Engineering, APAC", "category": "Engineering Leader"},
+    {"name": "Balaji Raghavan", "role": "Head of Engineering", "category": "Engineering Leader"}
+  ],
+  "Mindtickle": [
+    {"name": "Pearl Chadha", "role": "Lead, Talent Acquisition", "category": "HR / Talent"},
+    {"name": "Akshata Kotian", "role": "Senior Talent Partner", "category": "HR / Talent"},
+    {"name": "Mahesh B.N.", "role": "People Success Lead", "category": "HR / Talent"}
+  ],
+  "LambdaTest (TestMu AI)": [
+    {"name": "Chandni Chopra", "role": "HR Director", "category": "HR / Talent"},
+    {"name": "Himanshi Tomer", "role": "Associate Director - HR", "category": "HR / Talent"}
+  ],
+  "BrowserStack": [
+    {"name": "Rohit Munjal", "role": "SVP, People", "category": "HR / Talent"}
+  ],
+  "InVideo": [
+    {"name": "Aman Sanghrajka", "role": "Head of People & Culture", "category": "HR / Talent"}
+  ],
+  "Kapture CX": [
+    {"name": "Devika Rajeev", "role": "Head of HR", "category": "HR / Talent"},
+    {"name": "Kapture CX Recruiting", "role": "Careers & HR Inbox", "category": "HR / Talent", "email": "work@kapture.cx", "email_status": "verified_public"}
+  ],
+  "Polygon Labs": [
+    {"name": "James Dawes", "role": "Head of Talent Acquisition", "category": "HR / Talent"},
+    {"name": "Ricky Fiel", "role": "VP of Global People & Talent Ops", "category": "HR / Talent"}
+  ],
+  "Spyne": [
+    {"name": "Sidharth Tyagi", "role": "Talent Acquisition Manager", "category": "HR / Talent"}
+  ],
+  "Lemurian Labs": [
+    {"name": "Christopher Vick", "role": "VP of Engineering", "category": "Engineering Leader"},
+    {"name": "Adam Robertson", "role": "Head of AI Infrastructure", "category": "Engineering Leader"}
+  ],
+  "Soket AI": [
+    {"name": "Soket AI Team", "role": "Careers & Connect Inbox", "category": "HR / Talent", "email": "connect@soket.ai", "email_status": "verified_public"}
+  ]
+}

@@ -1,0 +1,82 @@
+import { useState } from 'react';
+
+export function SignupForm() {
+  const [name, setName] = useState('');
+  const [email, setEmail] = useState('');
+  const [status, setStatus] = useState('idle'); // 'idle' | 'submitting' | 'success' | 'error'
+  const [feedback, setFeedback] = useState('');
+
+  async function handleSubmit(e) {
+    e.preventDefault();
+    if (status === 'submitting') return;
+
+    const cleanName = name.trim();
+    const cleanEmail = email.trim();
+    setStatus('submitting');
+    setFeedback('');
+
+    try {
+      const res = await fetch('/api/signup', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name: cleanName, email: cleanEmail }),
+      });
+
+      if (!res.ok) {
+        const errData = await res.json().catch(() => ({}));
+        throw new Error(errData.message || 'Sign-up failed. Please check your details and try again.');
+      }
+
+      const data = await res.json();
+      setStatus('success');
+      setFeedback(`Welcome, ${cleanName}! Your customer number is ${data.id}`);
+      setName('');
+      setEmail('');
+    } catch (err) {
+      setStatus('error');
+      setFeedback(err.message || 'Network error. Please try again.');
+    }
+  }
+
+  const isSubmitting = status === 'submitting';
+
+  return (
+    <form onSubmit={handleSubmit} aria-busy={isSubmitting}>
+      <div>
+        <label htmlFor="name">Name</label>
+        <input
+          id="name"
+          name="name"
+          type="text"
+          required
+          value={name}
+          onChange={(e) => setName(e.target.value)}
+          disabled={isSubmitting}
+        />
+      </div>
+
+      <div>
+        <label htmlFor="email">Email</label>
+        <input
+          id="email"
+          name="email"
+          type="email"
+          required
+          value={email}
+          onChange={(e) => setEmail(e.target.value)}
+          disabled={isSubmitting}
+        />
+      </div>
+
+      <button type="submit" disabled={isSubmitting}>
+        {isSubmitting ? 'Signing up...' : 'Sign up'}
+      </button>
+
+      {feedback && (
+        <div role={status === 'error' ? 'alert' : 'status'} aria-live="polite">
+          {feedback}
+        </div>
+      )}
+    </form>
+  );
+}

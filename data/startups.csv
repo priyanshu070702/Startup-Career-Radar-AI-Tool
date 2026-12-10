@@ -1,0 +1,119 @@
+Company,City,Locality (approx.),Domain,Total funding (USD M),Funding approx?,Latest stage,Last round,Team size (est.),Founded,Founders,What they do,Website
+Razorpay,Bengaluru,Koramangala,Fintech,741.0,,Series F,2021-12,1000+,2014,Harshil Mathur; Shashank Kumar,Payments & banking platform; AI-agent payments,razorpay.com
+Krutrim,Bengaluru,Koramangala,Foundation Models,524.0,yes,Corporate / Growth,2024-01,201-500,2023,Bhavish Aggarwal,Ola group's AI lab: Indic LLMs and AI cloud,olakrutrim.com
+Polygon Labs,Bengaluru,Koramangala,Web3 & Crypto,450.0,,Strategic round,2022-02,201-500,2017,Sandeep Nailwal; Jaynti Kanani; Anurag Arjun; Mihailo Bjelic,"Ethereum scaling & payments chain (remote-first, Indian roots)",polygon.technology
+Postman,Bengaluru,Indiranagar,AI Infra & DevTools,433.0,,Series D,2021,1000+,2014,Abhinav Asthana; Ankit Sobti; Abhijit Kane,"API platform, now with AI agent tooling",postman.com
+CoinSwitch,Bengaluru,Koramangala,Web3 & Crypto,310.0,yes,Series C,2021-10,501-1000,2017,Ashish Singhal; Govind Soni; Vimal Sagar Tiwari,Crypto & multi-asset investing platform,coinswitch.co
+Sarvam AI,Bengaluru,Indiranagar,Foundation Models,275.0,,Series B,2026-06,201-500,2023,Vivek Raghavan; Pratyush Kumar,"Sovereign Indic LLMs, speech & enterprise AI",sarvam.ai
+Emergent,Bengaluru,HSR Layout,AI Agents & Apps,230.0,,Series C,2026-07,201-500,2024,Mukund Jha; Madhav Jha,"Agentic ""vibe-coding"" app builder; unicorn in 2026",emergent.sh
+Observe.AI,Bengaluru,Bellandur,Voice & Conversational AI,214.0,,Series C,2022,201-500,2017,Swapnil Jain; Akash Singh; Sharath Keshava Narayana; Vinod Kumar,Contact-centre AI agents & QA (SF + Bengaluru),observe.ai
+Juspay,Bengaluru,Koramangala,Fintech,145.0,yes,Series D,2025,1000+,2012,Vimal Kumar; Sheetal Lalwani,"Payments infrastructure (HyperSwitch, UPI stack)",juspay.io
+Ema,Bengaluru,Indiranagar,AI Agents & Apps,138.0,yes,Growth round,2026-09,201-500,2023,Surojit Chatterjee; Souvik Sen,"Universal AI employee for enterprises (US HQ, big Bengaluru team)",ema.co
+Hasura,Bengaluru,Koramangala,AI Infra & DevTools,136.5,,Series C,2022,201-500,2017,Tanmai Gopal; Rajoshi Ghosh,Data/API layer (PromptQL) for AI apps,hasura.io
+Yellow.ai,Bengaluru,HSR Layout,Voice & Conversational AI,102.0,,Series C,2021,501-1000,2016,Raghu Ravinutala; Jaya Kishore Reddy Gollareddy; Rashid Khan,Agentic customer-service automation,yellow.ai
+Pixxel,Bengaluru,HSR Layout,Deeptech & Space,95.0,,Series B,2023,201-500,2019,Awais Ahmed; Kshitij Khandelwal,Hyperspectral satellite constellation + AI analytics,pixxel.space
+SpotDraft,Bengaluru,Indiranagar,AI Agents & Apps,89.0,yes,Series B,2026-01,201-500,2017,Shashank Bijapur; Madhav Bhagat; Rohith Salim,AI contract management for legal teams,spotdraft.com
+Avail,Bengaluru,Indiranagar,Web3 & Crypto,75.0,,Series A,2024-02,51-200,2023,Anurag Arjun; Prabal Banerjee,Modular data-availability & chain-abstraction layer,availproject.org
+Digantara,Bengaluru,Hebbal,Deeptech & Space,65.0,yes,Series B,2025,201-500,2018,Anirudh Sharma; Rahul Rawat; Tanveer Ahmed,Space situational awareness & space surveillance,digantara.co.in
+Ultrahuman,Bengaluru,Domlur,HealthTech AI,60.0,yes,Series C,2024,501-1000,2019,Mohit Kumar; Vatsal Singhal,Smart ring & metabolic-health wearables,ultrahuman.com
+Avataar,Bengaluru,MG Road,AI Agents & Apps,52.0,,Series B,2022,51-200,2014,Sravanth Aluru; Gaurav Baid + 2,GenAI 3D / video creation for commerce,avataar.ai
+Appsmith,Bengaluru,Domlur,AI Infra & DevTools,51.5,,Series B,2022,51-200,2019,Abhishek Nayak; Arpit Mohan; Nikhil Nandagopal,Open-source low-code internal-tool builder,appsmith.com
+SigTuple,Bengaluru,JP Nagar,HealthTech AI,45.0,yes,Series C,,51-200,2015,Rohit Kumar Pandey; Tathagato Rai Dastidar; Apurv Anand,AI + robotics for digital pathology,sigtuple.com
+CloudSEK,Bengaluru,Whitefield,Cybersecurity,40.0,yes,Series B,2025,201-500,2015,Rahul Sasi; Bofin Babu; Sourabh Issar,AI-driven digital-risk & threat intelligence,cloudsek.com
+Atomicwork,Bengaluru,Bellandur,AI Agents & Apps,39.0,,Series A,2025,51-200,2022,Vijay Rayapati; Kiran Darisi; Parsuram Vijayasankar,Agentic AI for IT service management,atomicwork.com
+Ati Motors,Bengaluru,Electronic City,Robotics & Vision,33.0,yes,Series B,2024,51-200,2017,Saivenkataraman Ayyar; Sriram Ganesh,Autonomous industrial robots for factories,atimotors.com
+Zluri,Bengaluru,Koramangala,SaaS,32.0,,Series B,2022,201-500,2020,Ritish Reddy; Chaithanya Yambari; Sethu Meenakshisundaram,SaaS management & identity governance,zluri.com
+QpiAI,Bengaluru,Hebbal,Deeptech & Space,32.0,yes,Series A,2025-07,51-200,2019,Nagendra Nagaraja,Quantum computing + AI (National Quantum Mission),qpiai.tech
+Entropik,Bengaluru,HSR Layout,AI Agents & Apps,32.0,yes,Series B,2022,201-500,2016,Ranjan Kumar; Lava Kumar,"AI consumer-research platform (Decode, Qatalyst)",entropik.io
+Sprinto,Bengaluru,HSR Layout,SaaS,31.8,,Series B,2024,201-500,2020,Girish Redekar; Raghuveer Kancherla,"Automated security compliance (SOC 2, ISO)",sprinto.com
+Wysa,Bengaluru,Jayanagar,HealthTech AI,30.0,,Series B,2022,51-200,2015,Jo Aggarwal; Ramakant Vempati,AI mental-health companion,wysa.com
+Composio,Bengaluru,HSR Layout,AI Infra & DevTools,29.0,,Series A,2025-07,51-200,2023,Soham Ganatra; Karan Vaidya,Tool & integration layer for AI agents (SF + Bengaluru),composio.dev
+Nurix AI,Bengaluru,Koramangala,Voice & Conversational AI,27.5,,Seed / Series A,2024-11,51-200,2024,Mukesh Bansal,Enterprise voice & chat AI agents,nurix.ai
+TrueFoundry,Bengaluru,HSR Layout,AI Infra & DevTools,21.0,,Series A,2025-02,51-200,2021,Nikunj Bajaj; Abhishek Choudhary; Anuraag Gutgutia,Platform to deploy and scale LLMs/agents on any cloud,truefoundry.com
+Smallest.ai,Bengaluru,HSR Layout,Voice & Conversational AI,21.0,,Series A,2026-08,51-200,2023,Sudarshan Kamath; Akshat Mandloi,Real-time speech models and voice agents,smallest.ai
+Gnani.ai,Bengaluru,Jayanagar,Voice & Conversational AI,20.0,yes,Series B,2026-03,201-500,2016,Ganesh Gopalan; Ananth Nagaraj,Voice-first AI for Indian languages (IndiaAI model builder),gnani.ai
+SatSure,Bengaluru,Indiranagar,Deeptech & Space,20.0,,Series A,2026-06,51-200,2017,Prateep Basu; Abhishek Raju; Rashmit Singh Sukhmani,Satellite-data + AI decision intelligence,satsure.co
+Portkey,Bengaluru,Koramangala,AI Infra & DevTools,18.0,,Series A,2026-02,51-200,2023,Rohit Agarwal; Ayush Garg,AI gateway / control plane for production LLM apps,portkey.ai
+Niramai,Bengaluru,Koramangala,HealthTech AI,16.0,yes,Series A,,51-200,2016,Geetha Manjunath; Nidhi Mathur,AI thermal-imaging breast-cancer screening,niramai.com
+Mudrex,Bengaluru,HSR Layout,Web3 & Crypto,16.0,yes,Series A,,51-200,2018,Edul Patel; Alankar Saxena; Prince Arora; Rohit Goyal,Crypto investing platform,mudrex.com
+Ringg AI,Bengaluru,Koramangala,Voice & Conversational AI,15.5,,Series A,2026,11-50,2023,Kali Vemuru + 2,Voice AI agents for enterprise calling,ringg.ai
+CynLr,Bengaluru,Electronic City,Robotics & Vision,15.3,,Series A,2024,51-200,2019,Gokul NA; Nikhil Ramaswamy,Visual intelligence for robot manipulation,cynlr.com
+Vorflux,Bengaluru,Koramangala,AI Agents & Apps,15.0,,Undisclosed,2026,11-50,2026,Prasanna Sankar,New AI company from Rippling co-founder,
+Kapture CX,Bengaluru,HSR Layout,AI Agents & Apps,14.0,yes,Series B,2026-07,501-1000,2014,Sajeeth Wahab + team,Verticalised agentic AI for customer support,kapture.cx
+SwitchOn,Bengaluru,BTM Layout,Robotics & Vision,13.2,,Pre-Series B,,51-200,2017,Aniruddha Banerjee + 1,AI visual inspection for manufacturing,switchon.io
+Flash.co,Bengaluru,Koramangala,AI Agents & Apps,12.5,,Seed,,11-50,2022,Ranjith Boyanapalli,AI shopping assistant / commerce,flash.co
+Murf AI,Bengaluru,HSR Layout,Voice & Conversational AI,11.5,,Series A,2022,201-500,2020,Ankur Edkie; Divyanshu Pandey; Sneha Roy,AI voice generation studio & TTS API,murf.ai
+GalaxEye,Bengaluru,Malleshwaram,Deeptech & Space,10.0,yes,Series A+,2026-09,51-200,2021,Suyash Singh; Denil Chawda; Kishan Thakkar; Pranit Mehta; Rakshit Bhatt,Multi-sensor (SAR + optical) earth observation,galaxeye.space
+Biconomy,Bengaluru,Indiranagar,Web3 & Crypto,10.0,yes,Series A,2021,51-200,2019,Ahmed Al-Balaghi; Aniket Jindal; Sachin Tomar,Account-abstraction & transaction infra for dApps,biconomy.io
+Simplismart,Bengaluru,Koramangala,AI Infra & DevTools,8.0,yes,Series A,2024-10,11-50,2022,Amritanshu Jain; Devansh Ghatak,Fast inference & MLOps orchestration engine,simplismart.ai
+Lyzr,Bengaluru,Koramangala,AI Agents & Apps,8.0,yes,Series A,2025-10,51-200,2023,Siva Surendira + team,"Agentic OS for enterprises (US HQ, Bengaluru team)",lyzr.ai
+Spheron Network,Bengaluru,Koramangala,Web3 & Crypto,7.0,,Series A,,11-50,2020,Prashant Maurya; Mitrasish Mukherjee,Decentralised GPU compute network (AI x Web3),spheron.network
+Bolna,Bengaluru,HSR Layout,Voice & Conversational AI,6.0,yes,Seed,2025,11-50,2024,Maitreya Wagh; Prateek Sachan,Open-source voice-agent orchestration platform,bolna.ai
+Fibr AI,Bengaluru,Indiranagar,AI Agents & Apps,5.7,yes,Seed,2025,11-50,2023,Pritam Roy; Ankur Goyal,AI agents that personalise websites for marketers,fibr.ai
+Frinks AI,Bengaluru,Yeshwanthpur,Robotics & Vision,5.4,,Pre-Series A,,51-200,2020,Aditya Agrwal + 2,Vision-AI quality control for factories,frinks.ai
+Myelin Foundry,Bengaluru,Indiranagar,AI Infra & DevTools,5.3,yes,Venture round,2026-02,51-200,2019,Gopichand Katragadda + team,"Edge AI for video, automotive & media",
+Navana.ai,Bengaluru,Indiranagar,Voice & Conversational AI,4.2,,Series A,2026,11-50,2018,Raoul Nanavati + 1,Vernacular voice AI for Bharat users,navana.ai
+Reverie Language Technologies,Bengaluru,JP Nagar,Voice & Conversational AI,4.0,yes,Series A,,51-200,2009,Arvind Pani; Vivekananda Pani,Indian-language translation & speech tech,reverieinc.com
+CraftifAI,Bengaluru,Whitefield,AI Infra & DevTools,3.0,,Seed,2026-02,11-50,2024,Pratik Sharda + 1,AI copilots for embedded engineers,
+RevRag.AI,Bengaluru,HSR Layout,AI Agents & Apps,2.5,,Seed,,11-50,2025,Ashutosh Prakash Singh + 2,AI agents for BFSI sales & onboarding,revrag.ai
+Jurisphere.ai,Bengaluru,Jayanagar,AI Agents & Apps,2.2,,Seed,,11-50,2024,Jayanth J + 4,AI research & drafting for lawyers,jurisphere.ai
+H2LooP,Bengaluru,Electronic City,AI Infra & DevTools,2.0,,Seed,2026,11-50,2024,Pulkit Agrawal + 1,AI platform for embedded-systems engineering,h2loop.ai
+Maya Research,Bengaluru,Koramangala,Voice & Conversational AI,1.9,,Seed,2026-06,11-50,2024,,Open voice-generation models,
+UnifyApps,Gurugram,Golf Course Road,AI Agents & Apps,83.0,yes,Series B,2026,201-500,2023,Pavitar Singh,Enterprise AI agents + integration platform,unifyapps.com
+Leena AI,Gurugram,Cyber City,AI Agents & Apps,40.0,,Series B,,201-500,2015,Adit Jain; Anand Prajapati; Mayank Goyal,Agentic AI colleague for HR/IT/finance,leena.ai
+Spyne,Gurugram,Golf Course Road,AI Agents & Apps,24.2,,Series A,2024,201-500,2018,Sanjay Kumar; Deepti Prasad,GenAI visuals & AI for car dealers,spyne.ai
+Intello Labs,Gurugram,Udyog Vihar,Robotics & Vision,20.9,,Series B,,51-200,2016,Milan Sharma; Devendra Chandani + 2,Vision AI for food & agri quality,intellolabs.com
+GobbleCube,Gurugram,Sector 44,AI Agents & Apps,15.0,yes,Series A,2026-04,51-200,2023,,AI growth analytics for quick-commerce brands,gobblecube.ai
+TrueFan AI,Gurugram,Sohna Road,AI Agents & Apps,11.0,,Series A,2026-06,51-200,2021,Nimish Goel; Devender Bindal,Real-time AI video agents & personalised video,truefan.ai
+Awiros,Gurugram,Cyber City,Robotics & Vision,7.0,,Series A,,51-200,2015,Vikram Gupta + 1,Video-intelligence OS & app store,awiros.com
+Soket AI,Gurugram,Golf Course Ext. Rd,Foundation Models,4.0,,Undisclosed,,11-50,2019,Abhishek Upperwal,Sovereign multilingual LLMs (Project EKA),soket.ai
+Phot.ai,Gurugram,Sector 44,AI Agents & Apps,3.7,,Seed,,11-50,2022,Akshit Raja + 1,GenAI photo & design tools,phot.ai
+HireBound,Gurugram,Cyber City,AI Agents & Apps,2.0,,Seed,,11-50,2024,Kumar Vikramaditya + 1,AI hiring platform,
+Febi.ai,Gurugram,MG Road,AI Agents & Apps,2.0,,Pre-Series A,,11-50,2022,Amit Jindal + 3,AI finance co-pilot for SMEs,febi.ai
+Darwix AI,Gurugram,Golf Course Road,Voice & Conversational AI,1.5,,Seed,,11-50,2022,Ajay Sethi; Hanit Awal,GenAI sales-conversation intelligence,darwix.ai
+Vibrium,Gurugram,Sector 44,AI Agents & Apps,1.0,,Seed,,11-50,2025,Akshat Saxena,Early-stage AI startup,
+Dubverse,Gurugram,Udyog Vihar,Voice & Conversational AI,0.8,,Seed,,11-50,2021,Anuja Dhawan; Varshul Gupta,AI dubbing & voiceovers,dubverse.ai
+ProactAI,Gurugram,Udyog Vihar,Foundation Models,0.8,,Seed,2026-06,11-50,2024,Adarsh Jain + 2,Vision foundation models for infrastructure,
+Zenoti,Hyderabad,HITEC City,SaaS,331.0,,Series D,2021,1000+,2010,Sudheer Koneru + team,Salon/spa management SaaS with AI (Bellevue + Hyd),zenoti.com
+Darwinbox,Hyderabad,HITEC City,SaaS,300.0,yes,Growth,2026-09,1000+,2015,Jayant Paleti; Chaitanya Peddi; Rohit Chennamaneni,AI-first HR & payroll platform,darwinbox.com
+Kore.ai,Hyderabad,HITEC City,Voice & Conversational AI,223.0,,Series D,2024-01,1000+,2014,Raj Koneru,Enterprise agentic AI platform (Orlando + Hyd),kore.ai
+Skyroot Aerospace,Hyderabad,Gachibowli,Deeptech & Space,95.0,yes,Series C,2023,501-1000,2018,Pawan Kumar Chandana; Naga Bharath Daka,Private orbital launch vehicles (Vikram series),skyroot.in
+Keka,Hyderabad,Gachibowli,SaaS,57.0,,Series A,2022,501-1000,2016,Vijay Yalamanchili + team,HR & payroll SaaS for SMBs,keka.com
+Equal AI,Hyderabad,Madhapur,AI Agents & Apps,40.0,,Series B,2026-06,51-200,2022,,"Consumer AI assistant, call mgmt & identity",equal.in
+Lemurian Labs,Hyderabad,Gachibowli,AI Infra & DevTools,37.0,,Series A,,11-50,2018,Jay Dawani + 1,Software stack for efficient AI compute,lemurianlabs.com
+Deccan AI,Hyderabad,HITEC City,AI Infra & DevTools,25.0,,Series A,2026-03,51-200,2024,Rukesh Reddy,Post-training data & evals for frontier labs,deccan.ai
+Dhruva Space,Hyderabad,Begumpet,Deeptech & Space,15.0,yes,Series A,2024,51-200,2012,Sanjay Nekkanti + team,Satellite platforms & ground stations,dhruvaspace.com
+Marut Drones,Hyderabad,Banjara Hills,Robotics & Vision,8.0,yes,Series A,2024,51-200,2019,Prem Kumar Vislawath; Sai Kumar Chinthala; Suraj Peddi,Agri & defence drones,marutdrones.com
+Perceptyne,Hyderabad,Kondapur,Robotics & Vision,3.0,,Seed,,11-50,2021,Jagga Raju N + 2,Humanoid / dexterous industrial robots,perceptyne.com
+BrowserStack,Mumbai,Andheri East,AI Infra & DevTools,250.0,,Series B,2021-06,1000+,2011,Ritesh Arora; Nakul Aggarwal,Cloud testing platform with AI agents,browserstack.com
+CoinDCX,Mumbai,Lower Parel,Web3 & Crypto,244.0,yes,Series D+,2025-10,501-1000,2018,Sumit Gupta; Neeraj Khandelwal,India's largest crypto exchange,coindcx.com
+Qure.ai,Mumbai,Goregaon,HealthTech AI,125.0,,Series D,2024-09,201-500,2016,Prashant Warier; Pooja Rao,"AI for medical imaging (X-ray, CT)",qure.ai
+InVideo,Mumbai,Worli,AI Agents & Apps,52.0,yes,Series B,2022,201-500,2017,Sanket Shah + team,GenAI video creation (invideo AI),invideo.io
+Neysa,Mumbai,Andheri East,AI Infra & DevTools,49.9,,Series A,2024-10,51-200,2023,Sharad Sanghi; Anindya Das,GPU cloud & AI acceleration platform,neysa.ai
+GreyLabs AI,Mumbai,Powai,Voice & Conversational AI,11.5,,Series A,2026,51-200,2023,Aman Goel + 1,Conversation intelligence for BFSI,greylabs.ai
+Data Science Wizards,Mumbai,Malad,AI Infra & DevTools,8.4,,Pre-Series A,,51-200,2019,Pritesh Tiwari + 3,Enterprise AI platform (UnifyAI),
+Assert AI,Mumbai,Andheri East,Robotics & Vision,6.0,,Series A,,51-200,2018,Job Philip + 2,Video analytics / vision AI,assertai.com
+Grexa AI,Mumbai,Bandra,AI Agents & Apps,1.8,,Seed,,11-50,2024,Ashutosh Kumar + 1,AI marketing agents for local businesses,grexa.ai
+Fire AI,Mumbai,Lower Parel,AI Agents & Apps,1.4,,Seed,,11-50,2024,Vipul Prakash,AI analytics agents for businesses,
+Innovaccer,Noida,Sector 126,HealthTech AI,675.0,yes,Series F,2025-01,1000+,2014,Abhinav Shashank; Kanav Hasija; Sandeep Gupta,Healthcare data & AI agents (SF + Noida),innovaccer.com
+LambdaTest (TestMu AI),Noida,Sector 132,AI Infra & DevTools,108.0,,Series D,2025,501-1000,2017,Asad Khan; Jay Singh + 1,AI-native software testing cloud,lambdatest.com
+Classplus,Noida,Sector 63,SaaS,90.0,yes,Series D,2021,1000+,2018,Mukul Rustagi; Bhaswat Agarwal + team,Creator/educator app-building SaaS,classplusapp.com
+Credgenics,Noida,Sector 62,Fintech,75.0,yes,Series B,2022,501-1000,2018,Rishabh Goel; Anand Agrawal; Mayank Khera,AI debt-collection & legal-tech SaaS,credgenics.com
+Redrob,Noida,Sector 63,AI Agents & Apps,4.0,,Seed,,51-200,2018,,AI talent & hiring platform,redrob.io
+Alphadroid,Noida,Sector 16,Robotics & Vision,3.8,,Pre-Series A,2026-05,11-50,2022,,Service robots with AI,
+Consint,Noida,Sector 132,Deeptech & Space,2.9,,Series A,,11-50,2020,Ashish Chaturvedi + 2,Defence & security AI,consint.ai
+Constems-AI,Noida,Sector 62,AI Agents & Apps,2.0,,Seed,2026-03,11-50,,,AI startup (seed 2026),
+LLUMO AI,Noida,Sector 62,AI Infra & DevTools,1.0,,Seed,,11-50,2023,Akshat Anand + 1,LLM evaluation & cost optimisation,llumo.ai
+Devnagri,Noida,Sector 63,Voice & Conversational AI,0.6,yes,Seed,,51-200,2020,Himanshu Sharma; Nakul Kundra,AI translation for Indian languages,devnagri.com
+Ripik.AI,Noida,Sector 90,Robotics & Vision,0.5,yes,Seed,,51-200,2021,Pinak Dattaray + 1,Vision AI for heavy manufacturing,ripik.ai
+Icertis,Pune,Kharadi,SaaS,521.0,,Series F+,2025,1000+,2009,Samir Bodas; Monish Darda,AI contract intelligence platform,icertis.com
+Druva,Pune,Viman Nagar,Cybersecurity,475.0,,Series H,2021,1000+,2008,Jaspreet Singh; Milind Borate; Ramani Kothandaraman,SaaS data protection & AI-powered recovery,druva.com
+Mindtickle,Pune,Baner,SaaS,281.0,,Series E,2021,1000+,2011,Krishna Depura; Mohit Garg; Nishant Mungali + 2,AI revenue-enablement platform,mindtickle.com
+AgroStar,Pune,Aundh,SaaS,150.0,yes,Series D,2025-11,1000+,2013,Shardul Sheth; Sitanshu Sheth,Agri-commerce & advisory platform,agrostar.in
+Intangles,Pune,Baner,Robotics & Vision,40.0,yes,Series B,2025-10,201-500,2016,Anup Patil + team,Digital-twin & predictive AI for vehicles,intangles.ai
+Rivvun AI,Pune,Kalyani Nagar,AI Agents & Apps,7.6,,Seed,2026-06,11-50,2025,,"AI startup (seed, 2026)",
+RedBrick AI,Pune,Baner,HealthTech AI,4.6,yes,Seed,2022,11-50,2021,Shivam Sharma; Derek Lukacs,Medical-imaging annotation for AI,redbrickai.com
+NudgeBee,Pune,Hinjewadi,AI Agents & Apps,3.0,,Seed,2026,11-50,2023,,AI agents for cloud operations / SRE,nudgebee.com
+Companion Labs,Pune,Koregaon Park,AI Agents & Apps,2.5,,Seed,2026-02,11-50,2025,Ajit Pol + 1,Interactive consumer AI (Peak XV Surge),
+NYAI,Pune,Shivajinagar,AI Agents & Apps,1.5,,Seed,2026-08,11-50,2025,Chinmay Bhosale; Vikrant Labde,AI company (seed 2026),nyai.ai
+CurvetAI,Pune,Baner,AI Agents & Apps,0.7,,Pre-seed,2026-10,11-50,2025,Vivek Dubey; Utkarsh Gupta,Multi-model AI workspace with agents,
