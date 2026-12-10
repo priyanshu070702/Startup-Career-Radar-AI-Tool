@@ -16,6 +16,7 @@ sys.path.insert(0, str(ROOT))
 
 from src.career_scraper import scan_startup_careers
 from src.dashboard_gen import generate_dashboard_html
+from src.email_digest import load_smtp_config, send_daily_email_digest
 from src.matcher import ProfileMatcher
 from src.models import Startup
 from src.outreach import OutreachGenerator, sync_drafts_to_gmail_imap
@@ -53,6 +54,7 @@ def run_pipeline(
     workers: int = 15,
     use_playwright: bool = True,
     sync_imap: bool = False,
+    send_email: bool = False,
     skip_scrape: bool = False,
     clean_refresh: bool = False,
 ) -> Dict:
@@ -95,6 +97,7 @@ def run_pipeline(
     career_pages_found = 0
     jobs_matched = 0
     new_jobs = 0
+    new_job_urls = set()
     contacts_found = 0
     drafts_generated = 0
 
@@ -151,6 +154,7 @@ def run_pipeline(
                     jobs_matched += 1
                     if is_new:
                         new_jobs += 1
+                        new_job_urls.add(ev.url)
 
             matched.sort(key=lambda j: j.match_score, reverse=True)
             top_job = matched[0] if matched else None
@@ -173,30 +177,29 @@ def run_pipeline(
         )
 
     payload = storage.fetch_dashboard_payload()
-    generate_dashboard_html(payload, data_dir / "dashboard.html")
+    dashboard_path = data_dir / "dashboard.html"
+    generate_dashboard_html(payload, dashboard_path)
     (data_dir / "drafts_export.json").write_text(
         json.dumps(payload["drafts"], indent=2, ensure_ascii=False),
         encoding="utf-8",
     )
 
+    if send_email:
+        send_daily_email_digest(ROOT, payload, dashboard_path, new_job_urls=new_job_urls)
+
     if sync_imap:
-        env_path = ROOT / ".env"
-        if not env_path.exists():
-            fallback_env = Path("/Users/priyanshu/.gemini/antigravity/scratch/job-hunter-ai/.env")
-            if fallback_env.exists():
-                env_path = fallback_env
-        if env_path.exists():
-            env_vars = {}
-            for line in env_path.read_text(encoding="utf-8").splitlines():
-                line = line.strip()
-                if line and not line.startswith("#") and "=" in line:
-                    k, v = line.split("=", 1)
-                    env_vars[k.strip()] = v.strip().strip('"').strip("'")
-            user = env_vars.get("SMTP_USER")
-            pw = env_vars.get("SMTP_PASSWORD")
-            if user and pw:
-                created = sync_drafts_to_gmail_imap(payload["drafts"], user, pw, limit=30)
-                print(f"[Radar] Synced {created} drafts directly into Gmail [Gmail]/Drafts via IMAP.")
+        cfg = load_smtp_config(ROOT)
+        user = cfg.get("SMTP_USER")
+        pw = cfg.get("SMTP_PASSWORD")
+        if user and pw:
+            hiring_cos = {j["company"] for j in payload["jobs"]}
+            priority_drafts = [
+                d for d in payload["drafts"]
+                if d.get("email_status") == "verified_public"
+                or (d.get("company") in hiring_cos and d.get("contact_category") in ("HR / Talent", "Engineering Leader"))
+            ]
+            created = sync_drafts_to_gmail_imap(priority_drafts, user, pw, limit=25, storage=storage)
+            print(f"[Radar] Synced {created} new drafts into Gmail [Gmail]/Drafts via IMAP.")
 
     summary = {
         "startups": len(payload["startups"]),
@@ -216,7 +219,8 @@ def main():
     parser.add_argument("--limit", type=int, default=0, help="Limit number of startups (0 = all)")
     parser.add_argument("--workers", type=int, default=15, help="Concurrent website workers")
     parser.add_argument("--no-playwright", action="store_true", help="Disable Playwright JS fallback")
-    parser.add_argument("--sync-imap", action="store_true", help="Push drafts to Gmail [Gmail]/Drafts via IMAP")
+    parser.add_argument("--send-email", action="store_true", help="Send morning HTML digest email with dashboard attached")
+    parser.add_argument("--sync-imap", action="store_true", help="Push new drafts to Gmail [Gmail]/Drafts via IMAP")
     parser.add_argument("--clean-refresh", action="store_true", help="Clear old jobs/contacts before scanning (keeps non-NEW statuses)")
     parser.add_argument("--rebuild-dashboard", action="store_true", help="Rebuild dashboard & drafts from DB without re-scraping")
     parser.add_argument("--open", action="store_true", help="Open dashboard.html in default browser after run")
@@ -228,6 +232,7 @@ def main():
         workers=args.workers,
         use_playwright=not args.no_playwright,
         sync_imap=args.sync_imap,
+        send_email=args.send_email,
         skip_scrape=args.rebuild_dashboard,
         clean_refresh=args.clean_refresh,
     )

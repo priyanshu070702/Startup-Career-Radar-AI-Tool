@@ -19,6 +19,8 @@ cat > "$PLIST_PATH" <<EOF
     <array>
         <string>$PYTHON_BIN</string>
         <string>$APP_DIR/run_daily.py</string>
+        <string>--send-email</string>
+        <string>--sync-imap</string>
     </array>
     <key>WorkingDirectory</key>
     <string>$APP_DIR</string>
@@ -39,4 +41,5 @@ EOF
 
 launchctl unload "$PLIST_PATH" 2>/dev/null || true
 launchctl load "$PLIST_PATH"
-echo "Installed daily 8:30 AM launchd job: $PLIST_PATH"
+echo "✅ Installed & loaded daily 8:30 AM LaunchAgent: $PLIST_PATH"
+echo "📧 Sends daily morning email digest + syncs new Gmail drafts automatically."

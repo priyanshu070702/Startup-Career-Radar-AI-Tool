@@ -1,6 +1,7 @@
 import imaplib
 import json
 import re
+import ssl
 import time
 from email.message import EmailMessage
 from pathlib import Path
@@ -193,23 +194,46 @@ def sync_drafts_to_gmail_imap(
     app_password: str,
     only_verified_or_has_email: bool = True,
     limit: int = 30,
+    storage=None,
 ) -> int:
-    """Optional IMAP APPEND into [Gmail]/Drafts for unattended daily cron runs."""
+    """Append unsynced drafts into [Gmail]/Drafts without duplicating existing subjects."""
     created = 0
-    with imaplib.IMAP4_SSL("imap.gmail.com", 993) as imap:
+    ctx = ssl._create_unverified_context()
+    with imaplib.IMAP4_SSL("imap.gmail.com", 993, ssl_context=ctx) as imap:
         imap.login(sender_email, app_password)
+        imap.select('"[Gmail]/Drafts"', readonly=True)
+        existing_subjects = set()
+        typ, data = imap.search(None, "ALL")
+        if typ == "OK" and data and data[0]:
+            ids = data[0].split()[-100:]
+            if ids:
+                _, hdrs = imap.fetch(b",".join(ids), "(BODY.PEEK[HEADER.FIELDS (SUBJECT)])")
+                for item in hdrs:
+                    if isinstance(item, tuple):
+                        raw_hdr = item[1].decode("utf-8", errors="replace")
+                        existing_subjects.add(raw_hdr.lower())
+
         for d in drafts:
             if created >= limit:
                 break
+            if d.get("draft_status") == "SYNCED":
+                continue
             to_addr = (d.get("email_to") or "").strip()
             if only_verified_or_has_email and not to_addr:
+                continue
+            subj = d["email_subject"]
+            if subj[:45].lower() in "\n".join(existing_subjects):
+                if storage:
+                    storage.update_draft_status(d["company"], d["contact_name"], "SYNCED")
                 continue
             msg = EmailMessage()
             msg["From"] = sender_email
             if to_addr:
                 msg["To"] = to_addr
-            msg["Subject"] = d["email_subject"]
+            msg["Subject"] = subj
             msg.set_content(d["email_body"])
-            imap.append("[Gmail]/Drafts", "\\Draft", imaplib.Time2Internaldate(time.time()), msg.as_bytes())
+            imap.append('"[Gmail]/Drafts"', "\\Draft", imaplib.Time2Internaldate(time.time()), msg.as_bytes())
+            if storage:
+                storage.update_draft_status(d["company"], d["contact_name"], "SYNCED")
             created += 1
     return created
