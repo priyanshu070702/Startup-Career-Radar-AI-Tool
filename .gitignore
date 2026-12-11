@@ -1,0 +1,15 @@
+# Secrets & local environment
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated runtime artifacts & database
+data/radar.db
+data/dashboard.html
+data/drafts_export.json
+data/drafts/
+data/*.log
+.DS_Store
